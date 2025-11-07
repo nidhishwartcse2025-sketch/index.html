@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Priya Sharma | Portfolio</title>
+  
+  
+</head>
+<body>
+  <!-- Header and Navigation -->
+  <header>
+    <h1>Priya Sharma</h1>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <style>
+      /* Google Font and Reset */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  background-color: #f9f9f9;
+}
+
+/* Color Scheme */
+:root {
+  --primary-color: #0077cc;
+  --secondary-color: #005fa3;
+  --text-light: #fff;
+}
+
+/* Header and Navigation */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--primary-color);
+  color: var(--text-light);
+  padding: 15px 40px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: var(--text-light);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: yellow;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(to right, #0077cc, #00aaff);
+  color: white;
+}
+
+/* About */
+.about {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+/* Services */
+.services {
+  background-color: #eef5ff;
+  padding: 50px 20px;
+}
+
+.service-grid {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.service-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 280px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Portfolio */
+.portfolio {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.portfolio-item {
+  background-color: #ddd;
+  padding: 60px 0;
+  border-radius: 8px;
+}
+
+/* Testimonial (Float Example) */
+.testimonial {
+  float: right;
+  width: 250px;
+  background: #005fa3;
+  color: white;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 10px;
+}
+
+/* Contact Form */
+.contact {
+  padding: 50px 20px;
+  background-color: #eef5ff;
+  text-align: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+input, textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  width: 100%;
+}
+
+input:focus, textarea:focus {
+  border-color: var(--primary-color);
+  outline: none;
+}
+
+button {
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: var(--secondary-color);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background: var(--primary-color);
+  color: white;
+  padding: 15px;
+  clear: both;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+  }
+
+  .testimonial {
+    float: none;
+    width: auto;
+    margin: 20px auto;
+  }
+
+  .service-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+    </style>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <h2>Hi, I'm Priya Sharma</h2>
+    <p>A freelance web designer creating modern & responsive websites.</p>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>I’m a creative front-end developer passionate about clean design and user-friendly interfaces. I specialize in responsive web design using HTML, CSS, and JavaScript.</p>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="services">
+    <h2>Services</h2>
+    <div class="service-grid">
+      <div class="service-card">
+        <h3>Web Design</h3>
+        <p>Clean and modern web designs that attract and engage users.</p>
+      </div>
+      <div class="service-card">
+        <h3>Responsive Design</h3>
+        <p>Ensuring your website looks great on all screen sizes.</p>
+      </div>
+      <div class="service-card">
+        <h3>Branding</h3>
+        <p>Helping you establish a consistent and professional brand identity.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section id="portfolio" class="portfolio">
+    <h2>My Work</h2>
+    <div class="portfolio-grid">
+      <div class="portfolio-item">Project 1</div>
+      <div class="portfolio-item">Project 2</div>
+      <div class="portfolio-item">Project 3</div>
+      <div class="portfolio-item">Project 4</div>
+    </div>
+  </section>
+
+  <!-- Testimonial Sidebar -->
+  <aside class="testimonial">
+    <h3>Client Testimonial</h3>
+    <p>“Priya is an exceptional designer! She understood our vision perfectly.”</p>
+    <span>- Client, WebCorp</span>
+  </aside>
+
+  <!-- Contact Form -->
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Priya Sharma. All rights reserved.</p>
+  </footer>
+</body>
+</html>
